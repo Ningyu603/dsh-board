@@ -1,6 +1,6 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-23 07:30",
- "denom": 371,
+ "asof": "2026-12-24 04:36",
+ "denom": 373,
  "hard": 94,
  "lanes": [
   {
@@ -59,11 +59,11 @@ window.POLICY_ACTION = {
   },
   {
    "name": "灵活资源",
-   "n": 28,
+   "n": 29,
    "hard": 7,
    "soft": 14,
-   "other": 7,
-   "pct": 25.0,
+   "other": 8,
+   "pct": 24.1,
    "verdict": "混合线"
   },
   {
@@ -113,11 +113,11 @@ window.POLICY_ACTION = {
   },
   {
    "name": "算电协同",
-   "n": 26,
+   "n": 27,
    "hard": 2,
    "soft": 14,
-   "other": 10,
-   "pct": 7.7,
+   "other": 11,
+   "pct": 7.4,
    "verdict": "空壳线"
   },
   {
