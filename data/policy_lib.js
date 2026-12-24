@@ -1,9 +1,9 @@
 window.POLICY_LIB = {
- "asof": "2026-12-24 04:36",
+ "asof": "2026-12-25 04:35",
  "kpi": {
-  "total": 1811,
+  "total": 1813,
   "has_domain": 1724,
-  "has_domain_pct": 95.2,
+  "has_domain_pct": 95.1,
   "hard": 569,
   "hard_pct": 31.4,
   "soft": 860,
