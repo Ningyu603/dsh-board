@@ -1,11 +1,11 @@
 window.POLICY_LIB = {
- "asof": "2026-12-25 04:35",
+ "asof": "2026-12-26 04:35",
  "kpi": {
-  "total": 1813,
-  "has_domain": 1724,
-  "has_domain_pct": 95.1,
+  "total": 1817,
+  "has_domain": 1727,
+  "has_domain_pct": 95.0,
   "hard": 569,
-  "hard_pct": 31.4,
+  "hard_pct": 31.3,
   "soft": 860,
   "target": 630,
   "calc": 158,
@@ -1991,11 +1991,11 @@ window.POLICY_LIB = {
   {
    "code": "S04",
    "name": "电力市场与价格",
-   "n": 237,
+   "n": 238,
    "hard": 81,
-   "hard_pct": 34.2,
+   "hard_pct": 34.0,
    "soft": 115,
-   "soft_pct": 48.5,
+   "soft_pct": 48.3,
    "target": 51,
    "calc": 5,
    "local": 15,
@@ -4204,6 +4204,16 @@ window.POLICY_LIB = {
      "out": 0
     },
     {
+     "title": "20261225_内蒙古自治区能源局_内蒙古自治区能源局内蒙古自治区发展和改革委员会关于做好2027年内蒙古电力多边交易市场中长期交易有关",
+     "form": "其他",
+     "year": "",
+     "grade": "",
+     "md": "",
+     "md_rel": "",
+     "md_url": "",
+     "out": 0
+    },
+    {
      "title": "河南关于建立发电侧可靠容量补偿机制的通知(征求意见稿)",
      "form": "征求意见稿",
      "year": 2027,
@@ -4428,11 +4438,11 @@ window.POLICY_LIB = {
   {
    "code": "S05",
    "name": "新能源发电",
-   "n": 199,
+   "n": 200,
    "hard": 78,
-   "hard_pct": 39.2,
+   "hard_pct": 39.0,
    "soft": 93,
-   "soft_pct": 46.7,
+   "soft_pct": 46.5,
    "target": 79,
    "calc": 14,
    "local": 5,
@@ -6351,6 +6361,16 @@ window.POLICY_LIB = {
      "out": 0
     },
     {
+     "title": "20261224_重庆市能源局关于公开征求《重庆市2026年可再生能源电力消纳责任权重分解实施方案》意见的公告_通知公告_重庆市发展和改革",
+     "form": "其他",
+     "year": "",
+     "grade": "",
+     "md": "",
+     "md_rel": "",
+     "md_url": "",
+     "out": 0
+    },
+    {
      "title": "关于开展江苏分布式新能源聚合参与省内绿电市场交易试点入市相关工作的通知",
      "form": "通知/意见",
      "year": 2024,
@@ -6485,11 +6505,11 @@ window.POLICY_LIB = {
   {
    "code": "S06",
    "name": "储能氢能与新型电力系统",
-   "n": 202,
+   "n": 203,
    "hard": 72,
-   "hard_pct": 35.6,
+   "hard_pct": 35.5,
    "soft": 83,
-   "soft_pct": 41.1,
+   "soft_pct": 40.9,
    "target": 86,
    "calc": 24,
    "local": 9,
@@ -8419,6 +8439,16 @@ window.POLICY_LIB = {
     },
     {
      "title": "2026-12-11_辽宁省多用户绿电直连项目建设方案编制大纲（暂行）（辽发改电力字〔2026〕56号）",
+     "form": "其他",
+     "year": "",
+     "grade": "",
+     "md": "",
+     "md_rel": "",
+     "md_url": "",
+     "out": 0
+    },
+    {
+     "title": "20261223_大连市发展和改革委员会通知通告（无文号）关于2024-2026年大连市氢能产业发展专项资金计划支持项目和资金分配方案的公",
      "form": "其他",
      "year": "",
      "grade": "",

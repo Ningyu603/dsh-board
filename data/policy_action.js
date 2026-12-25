@@ -1,6 +1,6 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-25 04:35",
- "denom": 373,
+ "asof": "2026-12-26 04:35",
+ "denom": 385,
  "hard": 94,
  "lanes": [
   {
@@ -14,30 +14,21 @@ window.POLICY_ACTION = {
   },
   {
    "name": "标准核算",
-   "n": 44,
+   "n": 45,
    "hard": 23,
    "soft": 9,
-   "other": 12,
-   "pct": 52.3,
+   "other": 13,
+   "pct": 51.1,
    "verdict": "硬约束线"
   },
   {
    "name": "体制重构",
-   "n": 60,
+   "n": 61,
    "hard": 31,
    "soft": 12,
-   "other": 17,
-   "pct": 51.7,
+   "other": 18,
+   "pct": 50.8,
    "verdict": "硬约束线"
-  },
-  {
-   "name": "考核监管",
-   "n": 8,
-   "hard": 3,
-   "soft": 2,
-   "other": 3,
-   "pct": 37.5,
-   "verdict": "混合线"
   },
   {
    "name": "要素保障",
@@ -58,12 +49,21 @@ window.POLICY_ACTION = {
    "verdict": "混合线"
   },
   {
+   "name": "考核监管",
+   "n": 10,
+   "hard": 3,
+   "soft": 2,
+   "other": 5,
+   "pct": 30.0,
+   "verdict": "混合线"
+  },
+  {
    "name": "灵活资源",
-   "n": 29,
+   "n": 30,
    "hard": 7,
    "soft": 14,
-   "other": 8,
-   "pct": 24.1,
+   "other": 9,
+   "pct": 23.3,
    "verdict": "混合线"
   },
   {
@@ -86,46 +86,46 @@ window.POLICY_ACTION = {
   },
   {
    "name": "物理升级",
-   "n": 14,
+   "n": 16,
    "hard": 3,
    "soft": 6,
-   "other": 5,
-   "pct": 21.4,
+   "other": 7,
+   "pct": 18.8,
    "verdict": "混合线"
   },
   {
    "name": "绿电与消纳",
-   "n": 27,
+   "n": 28,
    "hard": 5,
    "soft": 19,
-   "other": 3,
-   "pct": 18.5,
+   "other": 4,
+   "pct": 17.9,
    "verdict": "混合线"
   },
   {
    "name": "电价机制",
-   "n": 16,
+   "n": 17,
    "hard": 2,
    "soft": 12,
-   "other": 2,
-   "pct": 12.5,
+   "other": 3,
+   "pct": 11.8,
    "verdict": "混合线"
   },
   {
    "name": "算电协同",
-   "n": 27,
+   "n": 28,
    "hard": 2,
    "soft": 14,
-   "other": 11,
-   "pct": 7.4,
+   "other": 12,
+   "pct": 7.1,
    "verdict": "空壳线"
   },
   {
    "name": "目标规划",
-   "n": 84,
+   "n": 86,
    "hard": 0,
    "soft": 56,
-   "other": 28,
+   "other": 30,
    "pct": 0.0,
    "verdict": "空壳线"
   }
