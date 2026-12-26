@@ -1,6 +1,6 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-26 04:35",
- "denom": 385,
+ "asof": "2026-12-27 04:36",
+ "denom": 391,
  "hard": 94,
  "lanes": [
   {
@@ -23,11 +23,11 @@ window.POLICY_ACTION = {
   },
   {
    "name": "体制重构",
-   "n": 61,
+   "n": 62,
    "hard": 31,
    "soft": 12,
-   "other": 18,
-   "pct": 50.8,
+   "other": 19,
+   "pct": 50.0,
    "verdict": "硬约束线"
   },
   {
@@ -77,38 +77,38 @@ window.POLICY_ACTION = {
   },
   {
    "name": "碳市场",
-   "n": 14,
+   "n": 15,
    "hard": 3,
    "soft": 3,
-   "other": 8,
-   "pct": 21.4,
+   "other": 9,
+   "pct": 20.0,
    "verdict": "混合线"
   },
   {
    "name": "物理升级",
-   "n": 16,
+   "n": 17,
    "hard": 3,
    "soft": 6,
-   "other": 7,
-   "pct": 18.8,
+   "other": 8,
+   "pct": 17.6,
    "verdict": "混合线"
   },
   {
    "name": "绿电与消纳",
-   "n": 28,
+   "n": 29,
    "hard": 5,
    "soft": 19,
-   "other": 4,
-   "pct": 17.9,
+   "other": 5,
+   "pct": 17.2,
    "verdict": "混合线"
   },
   {
    "name": "电价机制",
-   "n": 17,
+   "n": 18,
    "hard": 2,
    "soft": 12,
-   "other": 3,
-   "pct": 11.8,
+   "other": 4,
+   "pct": 11.1,
    "verdict": "混合线"
   },
   {
@@ -122,10 +122,10 @@ window.POLICY_ACTION = {
   },
   {
    "name": "目标规划",
-   "n": 86,
+   "n": 87,
    "hard": 0,
    "soft": 56,
-   "other": 30,
+   "other": 31,
    "pct": 0.0,
    "verdict": "空壳线"
   }
