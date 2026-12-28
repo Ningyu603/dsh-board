@@ -1,9 +1,9 @@
 window.POLICY_LIB = {
- "asof": "2026-12-27 07:30",
+ "asof": "2026-12-29 04:38",
  "kpi": {
-  "total": 1822,
-  "has_domain": 1730,
-  "has_domain_pct": 95.0,
+  "total": 1824,
+  "has_domain": 1731,
+  "has_domain_pct": 94.9,
   "hard": 569,
   "hard_pct": 31.2,
   "soft": 860,
@@ -9889,11 +9889,11 @@ window.POLICY_LIB = {
   {
    "code": "S08",
    "name": "工业与绿色制造",
-   "n": 171,
+   "n": 172,
    "hard": 65,
-   "hard_pct": 38.0,
+   "hard_pct": 37.8,
    "soft": 80,
-   "soft_pct": 46.8,
+   "soft_pct": 46.5,
    "target": 63,
    "calc": 20,
    "local": 3,
@@ -11643,6 +11643,16 @@ window.POLICY_LIB = {
     },
     {
      "title": "20261226_全国工业和信息化工作会议在京召开",
+     "form": "其他",
+     "year": "",
+     "grade": "",
+     "md": "",
+     "md_rel": "",
+     "md_url": "",
+     "out": 0
+    },
+    {
+     "title": "20261224_内蒙古自治区工业和信息化厅_内蒙古3家单位入选工信部首批国家级零碳工厂、零碳算力设施建设名单",
      "form": "其他",
      "year": "",
      "grade": "",

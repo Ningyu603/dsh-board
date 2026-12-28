@@ -1,6 +1,6 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-27 07:30",
- "denom": 391,
+ "asof": "2026-12-29 04:38",
+ "denom": 395,
  "hard": 94,
  "lanes": [
   {
@@ -14,20 +14,20 @@ window.POLICY_ACTION = {
   },
   {
    "name": "标准核算",
-   "n": 45,
+   "n": 46,
    "hard": 23,
    "soft": 9,
-   "other": 13,
-   "pct": 51.1,
+   "other": 14,
+   "pct": 50.0,
    "verdict": "硬约束线"
   },
   {
    "name": "体制重构",
-   "n": 62,
+   "n": 64,
    "hard": 31,
    "soft": 12,
-   "other": 19,
-   "pct": 50.0,
+   "other": 21,
+   "pct": 48.4,
    "verdict": "硬约束线"
   },
   {
@@ -122,10 +122,10 @@ window.POLICY_ACTION = {
   },
   {
    "name": "目标规划",
-   "n": 87,
+   "n": 88,
    "hard": 0,
    "soft": 56,
-   "other": 31,
+   "other": 32,
    "pct": 0.0,
    "verdict": "空壳线"
   }
