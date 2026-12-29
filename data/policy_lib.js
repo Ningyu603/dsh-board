@@ -1,11 +1,11 @@
 window.POLICY_LIB = {
- "asof": "2026-12-29 04:38",
+ "asof": "2026-12-30 04:35",
  "kpi": {
-  "total": 1824,
-  "has_domain": 1731,
-  "has_domain_pct": 94.9,
+  "total": 1827,
+  "has_domain": 1732,
+  "has_domain_pct": 94.8,
   "hard": 569,
-  "hard_pct": 31.2,
+  "hard_pct": 31.1,
   "soft": 860,
   "target": 630,
   "calc": 158,
@@ -4458,11 +4458,11 @@ window.POLICY_LIB = {
   {
    "code": "S05",
    "name": "新能源发电",
-   "n": 200,
+   "n": 201,
    "hard": 78,
-   "hard_pct": 39.0,
+   "hard_pct": 38.8,
    "soft": 93,
-   "soft_pct": 46.5,
+   "soft_pct": 46.3,
    "target": 79,
    "calc": 14,
    "local": 5,
@@ -6382,6 +6382,16 @@ window.POLICY_LIB = {
     },
     {
      "title": "20261224_重庆市能源局关于公开征求《重庆市2026年可再生能源电力消纳责任权重分解实施方案》意见的公告_通知公告_重庆市发展和改革",
+     "form": "其他",
+     "year": "",
+     "grade": "",
+     "md": "",
+     "md_rel": "",
+     "md_url": "",
+     "out": 0
+    },
+    {
+     "title": "20261229_辽宁省发展和改革委员会_关于明确辽宁省2026年度可再生能源电力消纳责任权重有关事项的通知（征求意见稿）",
      "form": "其他",
      "year": "",
      "grade": "",

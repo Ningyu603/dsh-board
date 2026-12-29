@@ -1,6 +1,6 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-29 04:38",
- "denom": 395,
+ "asof": "2026-12-30 04:35",
+ "denom": 399,
  "hard": 94,
  "lanes": [
   {
@@ -14,20 +14,20 @@ window.POLICY_ACTION = {
   },
   {
    "name": "标准核算",
-   "n": 46,
+   "n": 47,
    "hard": 23,
    "soft": 9,
-   "other": 14,
-   "pct": 50.0,
+   "other": 15,
+   "pct": 48.9,
    "verdict": "硬约束线"
   },
   {
    "name": "体制重构",
-   "n": 64,
+   "n": 65,
    "hard": 31,
    "soft": 12,
-   "other": 21,
-   "pct": 48.4,
+   "other": 22,
+   "pct": 47.7,
    "verdict": "硬约束线"
   },
   {
@@ -68,11 +68,11 @@ window.POLICY_ACTION = {
   },
   {
    "name": "制度转换",
-   "n": 13,
+   "n": 14,
    "hard": 3,
    "soft": 6,
-   "other": 4,
-   "pct": 23.1,
+   "other": 5,
+   "pct": 21.4,
    "verdict": "混合线"
   },
   {
@@ -95,11 +95,11 @@ window.POLICY_ACTION = {
   },
   {
    "name": "绿电与消纳",
-   "n": 29,
+   "n": 30,
    "hard": 5,
    "soft": 19,
-   "other": 5,
-   "pct": 17.2,
+   "other": 6,
+   "pct": 16.7,
    "verdict": "混合线"
   },
   {
