@@ -1,6 +1,6 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-31 07:30",
- "denom": 406,
+ "asof": "2027-01-02 04:37",
+ "denom": 421,
  "hard": 94,
  "lanes": [
   {
@@ -14,20 +14,20 @@ window.POLICY_ACTION = {
   },
   {
    "name": "标准核算",
-   "n": 47,
+   "n": 49,
    "hard": 23,
    "soft": 9,
-   "other": 15,
-   "pct": 48.9,
+   "other": 17,
+   "pct": 46.9,
    "verdict": "硬约束线"
   },
   {
    "name": "体制重构",
-   "n": 67,
+   "n": 75,
    "hard": 31,
    "soft": 12,
-   "other": 24,
-   "pct": 46.3,
+   "other": 32,
+   "pct": 41.3,
    "verdict": "硬约束线"
   },
   {
@@ -41,20 +41,20 @@ window.POLICY_ACTION = {
   },
   {
    "name": "分布式与园区",
-   "n": 30,
+   "n": 32,
    "hard": 9,
    "soft": 15,
-   "other": 6,
-   "pct": 30.0,
+   "other": 8,
+   "pct": 28.1,
    "verdict": "混合线"
   },
   {
    "name": "考核监管",
-   "n": 10,
+   "n": 11,
    "hard": 3,
    "soft": 2,
-   "other": 5,
-   "pct": 30.0,
+   "other": 6,
+   "pct": 27.3,
    "verdict": "混合线"
   },
   {
@@ -104,11 +104,11 @@ window.POLICY_ACTION = {
   },
   {
    "name": "电价机制",
-   "n": 18,
+   "n": 19,
    "hard": 2,
    "soft": 12,
-   "other": 4,
-   "pct": 11.1,
+   "other": 5,
+   "pct": 10.5,
    "verdict": "混合线"
   },
   {
@@ -122,10 +122,10 @@ window.POLICY_ACTION = {
   },
   {
    "name": "目标规划",
-   "n": 91,
+   "n": 92,
    "hard": 0,
    "soft": 56,
-   "other": 35,
+   "other": 36,
    "pct": 0.0,
    "verdict": "空壳线"
   }
