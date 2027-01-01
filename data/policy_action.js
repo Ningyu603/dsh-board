@@ -1,5 +1,5 @@
 window.POLICY_ACTION = {
- "asof": "2026-12-31 04:38",
+ "asof": "2026-12-31 07:30",
  "denom": 406,
  "hard": 94,
  "lanes": [
